@@ -1,0 +1,27 @@
+{
+  "name": "red-contrib-dh-template",
+  "version": "1.0.0",
+  "description": "template for nodered custom node",
+  "main": "template.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deng-h/node-red-contrib-dh-template.git"
+  },
+  "node-red" : {
+    "nodes": {
+        "template": "template.js"
+    }
+},
+  "keywords": [
+    "template"
+  ],
+  "author": "denghang",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/deng-h/node-red-contrib-dh-template/issues"
+  },
+  "homepage": "https://github.com/deng-h/node-red-contrib-dh-template#readme"
+}
